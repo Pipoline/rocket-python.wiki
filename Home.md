@@ -2,6 +2,6 @@ Welcome to the rocket-python wiki!
 
 
 * [Supported Calls](https://github.com/dstegelman/rocket-python/wiki/Supported-Calls)
-* [Contributing](Contributing)
-* [Installation](/Install)
-* [Usage](/Usage)
+* [Contributing](https://github.com/dstegelman/rocket-python/wiki/Contributing)
+* [Installation](https://github.com/dstegelman/rocket-python/wiki/Install)
+* [Usage](https://github.com/dstegelman/rocket-python/wiki/Usage)
